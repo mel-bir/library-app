@@ -74,9 +74,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 10px 30px;
-    position: fixed;
-    top: 0;
-    width: 100%;
+    margin-bottom: 20px;
 }
 
 .brand {
@@ -107,5 +105,74 @@ body {
 
 #add-book:hover {
     background-color: var(--primary-hover);
+    cursor: pointer;
+}
+
+#main-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 350px));
+    padding: 10px 20px;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 20px 20px;
+}
+
+.book-heading {
+    margin-bottom: 10px;
+}
+
+.book-metadata {
+    color: var(--text-muted);
+    font-size: var(--text-base);
+    margin-bottom: 10px;
+}
+
+.status-badge {
+    display: inline-block;
+    background-color: var(--status-read-bg);
+    color: var(--status-read-text);
+    padding: 7px;
+    border-radius: 100px;
+    font-size: var(--text-xs);
+    margin-bottom: 20px;
+    font-weight: var(--font-semibold);
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-light);
+    margin-top: 10px;
+    padding-top: 15px;
+}
+
+.read-toggle-btn {
+    padding: 10px 70px;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    font-weight: var(--font-semibold);
+    background-color: var(--bg-subtle);
+    color: var(--text-muted)
+}
+
+.remove-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: var(--danger-bg);
+    color: var(--danger-text);
+    border: 1px solid var(--danger-border);
+    font-weight: var(--font-semibold);
+}
+
+.read-toggle-btn:hover {
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: var(--danger-bg-hover);
     cursor: pointer;
 }
