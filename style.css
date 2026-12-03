@@ -66,6 +66,7 @@
 body {
     font-family: var(--font-sans);
     font-size: var(--text-md);
+    background-color: var(--bg-page);
 }
 
 .header {
@@ -119,6 +120,11 @@ body {
     border: 1px solid var(--border-light);
     border-radius: 10px;
     padding: 20px 20px;
+    background-color: var(--bg-card);
+}
+
+.card:hover {
+    box-shadow: 2px 4px 1px 0 var(--shadow-card);
 }
 
 .book-heading {
