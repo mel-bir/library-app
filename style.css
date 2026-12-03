@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  /* Surfaces & Backgrounds */
+  --bg-page: #f4f6f9;
+  --bg-card: #ffffff;
+  --bg-subtle: #f8fafc;
+  --backdrop-overlay: rgba(15, 23, 42, 0.45);
+
+  /* Text Hierarchy */
+  --text-primary: #0f172a;
+  --text-body: #1e293b;
+  --text-muted: #475569;
+  --text-inverse: #ffffff;
+
+  /* Primary Brand / Action */
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  /* Status Badges */
+  --status-read-bg: #dcfce7;
+  --status-read-text: #166534;
+  --status-unread-bg: #fef3c7;
+  --status-unread-text: #92400e;
+
+  /* Destructive / Remove Action */
+  --danger-bg: #fef2f2;
+  --danger-bg-hover: #fee2e2;
+  --danger-border: #fecaca;
+  --danger-text: #b91c1c;
+
+  /* Borders & Shadows */
+  --border-light: #e2e8f0;
+  --border-input: #cbd5e1;
+  --shadow-card: rgba(15, 23, 42, 0.05);
+  --shadow-modal: rgba(15, 23, 42, 0.2);
+}
