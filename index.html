@@ -26,5 +26,31 @@
             <!-- CONTENTS WILL BE DISPLAY HERE FROM THE JS CODE -->
         </div>
 
+        <dialog id="inputdialog" closedby="any">
+            <div class="formheader">
+                <h3>Add a New Book</h3>
+                <button id="close">X</button>
+            </div>
+    
+            <form id="form" method="dialog">
+
+                <label id="title">Title</label>
+                <input name="title" id="title" type="text" placeholder="e.g., The Hobbit" >
+
+                <label id="author">Author</label>
+                <input name="author" id="author"" type="text" placeholder="e.g., J.R.R Tolkien">
+
+                <label id="pages">Pages</label>
+                <input name="pages" id="pages" type="number" placeholder="e.g., 310">
+
+                <input id="check" type="checkbox">
+                <label name="check" id="check">I have read this book</label>
+
+                <button value="cancel">Cancel</button>
+                <button type="submit" id="confirm-btn">Add Book</button>
+                
+            </form>
+        </dialog>        
+
     </body>
 </html>
