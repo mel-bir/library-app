@@ -101,7 +101,7 @@ body {
     background-color: var(--primary);
     border: none;
     color: white;
-    font-weight: var(--font-semibold)
+    font-weight: var(--font-semibold);
 }
 
 #addbook-btn:hover {
@@ -181,4 +181,134 @@ body {
 .remove-btn:hover {
     background-color: var(--danger-bg-hover);
     cursor: pointer;
+}
+
+dialog {
+    align-self: center;
+    margin: 0 auto;
+    border: 1px solid var(--shadow-modal);
+    border-radius: 20px;
+    width: 450px;
+    font-family: var(--font-sans);
+    background-color: var(--bg-card);
+}
+
+dialog::backdrop {
+    background-color: var(--backdrop-overlay);
+    opacity: 1;
+}
+
+.formheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 30px;
+    font-size: var(--text-md);
+}
+
+#close {
+    padding: 5px;
+    border: transparent;
+    background-color: transparent;
+    color: var(--text-muted);
+    opacity: 0.5;
+    font-weight: var(--font-bold);
+    font-size: var(--text-md);
+}
+
+#close:hover {
+    background-color: var(--bg-subtle);
+    color: var(--text-body);
+    opacity: 1;
+    cursor: pointer;
+}
+
+input[type="text"] label,
+input[type="number"] label,
+input[type="text"],
+input[type="number"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border-input);
+    margin-top: 10px;
+}
+
+label {
+    font-weight: var(--font-semibold);
+    color: var(--text-body);
+    font-size: var(--text-sm);
+    opacity: 0.9;
+}
+
+input {
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+}
+
+input::placeholder {
+    color: var(--text-muted);
+    opacity: 0.5;
+    font-size: var(--text-sm);
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 30px;
+}
+
+.form-button-container {
+    align-self: flex-end;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="checkbox"] {
+    height: 1.2rem;
+    width: 1.1rem;
+    margin: 0;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid var(--primary);
+}
+
+.form-button-container > button{
+    margin-top: 20px;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: var(--font-sans);
+    font-weight: var(--font-bold);
+    opacity: 0.7;
+}
+
+.form-button-container > button:hover {
+    cursor: pointer;
+}
+
+#cancel {
+    margin-right: 5px;
+    border: 1px solid var(--border-input);
+    background-color: var(--bg-card);
+}
+
+#submit-btn {
+    background-color: var(--primary);
+    opacity: 1;
+    color: white;
+    border: none;
+}
+
+#submit-btn:hover {
+    background-color: var(--primary-hover);
 }
