@@ -139,13 +139,22 @@ body {
 
 .status-badge {
     display: inline-block;
-    background-color: var(--status-read-bg);
     color: var(--status-read-text);
     padding: 7px;
     border-radius: 100px;
     font-size: var(--text-xs);
     margin-bottom: 20px;
     font-weight: var(--font-semibold);
+}
+
+.status-badge.read {
+    background-color: var(--status-read-bg);
+    color: var(--status-read-text);
+}
+
+.status-badge.unread {
+    background-color: var(--status-unread-bg);
+    color: var(--status-unread-text);
 }
 
 .btn-container {
@@ -157,7 +166,7 @@ body {
 }
 
 .read-toggle-btn {
-    padding: 10px 70px;
+    padding: 10px 60px;
     border-radius: 8px;
     border: 1px solid var(--border-light);
     font-weight: var(--font-semibold);
