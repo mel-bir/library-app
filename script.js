@@ -1,4 +1,10 @@
-const mainContent = document.querySelector("#main-content");
+const mainContent = document.getElementById("main-content");
+const addBookBtn = document.getElementById("addbook-btn");
+const dialogBox = document.getElementById("inputdialog");
+const dialogCloseBtn = document.getElementById("close");
+const formCancelBtn = document.getElementById("cancel");
+const submitBtn = document.getElementById("submit-btn");
+const form = document.getElementById("form");
 
 const myLibrary = [
     {
@@ -76,3 +82,4 @@ function displayBook(){
 };
 
 displayBook();
+
