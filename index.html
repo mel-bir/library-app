@@ -29,25 +29,35 @@
         <dialog id="inputdialog" closedby="any">
             <div class="formheader">
                 <h3>Add a New Book</h3>
-                <button id="close">X</button>
+                <button id="close">✖</button>
             </div>
     
             <form id="form" method="dialog">
 
-                <label id="title">Title</label>
-                <input name="title" id="title" type="text" placeholder="e.g., The Hobbit" >
+                <div class="title">
+                    <label id="title">Title</label>
+                    <input name="title" id="title" type="text" placeholder="e.g., The Hobbit" required>
+                </div>
 
-                <label id="author">Author</label>
-                <input name="author" id="author"" type="text" placeholder="e.g., J.R.R Tolkien">
+                <div class="author">
+                    <label id="author">Author</label>
+                    <input name="author" id="author"" type="text" placeholder="e.g., J.R.R Tolkien" required>                    
+                </div>
 
-                <label id="pages">Pages</label>
-                <input name="pages" id="pages" type="number" placeholder="e.g., 310">
+                <div class="pages">
+                    <label id="pages">Pages</label>
+                    <input name="pages" id="pages" type="number" placeholder="e.g., 310" required>                    
+                </div>
 
-                <input id="check" type="checkbox">
-                <label name="check" id="check">I have read this book</label>
+                <div class="check">
+                    <input id="check" type="checkbox">
+                    <label name="check" id="check">I have read this book</label>                    
+                </div>
 
-                <button id="cancel" value="cancel">Cancel</button>
-                <button type="submit" id="submit-btn">Add Book</button>
+                <div class="form-button-container">
+                    <button id="cancel" value="cancel">Cancel</button>
+                    <button type="submit" id="submit-btn">Add Book</button>                    
+                </div>
                 
             </form>
         </dialog>        
