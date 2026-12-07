@@ -5,6 +5,7 @@ const dialogCloseBtn = document.getElementById("close");
 const formCancelBtn = document.getElementById("cancel");
 const submitBtn = document.getElementById("submit-btn");
 const form = document.getElementById("form");
+const checkBox = document.querySelector("input[type='checkbox']");
 
 const myLibrary = [
     {
@@ -30,7 +31,21 @@ function Book(title, author, pages, status){
 }
 
 function addBookToLibrary(){
-    //
+    const formData = new FormData(form);
+    const title = formData.get("title");
+    const author = formData.get("author");
+    const pages = formData.get("pages");
+    let status;
+    if (checkBox.checked){
+        status = "Read";
+    } else {
+        status = "Not read yet"
+    }
+
+    const book = new Book(title, author, pages, status);
+    myLibrary.length = 0;
+    myLibrary.push(book);
+    displayBook();
 }
 
 function displayBook(){
@@ -67,7 +82,12 @@ function displayBook(){
 
         btnContainer.classList.add("btn-container");
 
-        readToggleBtn.textContent = "Mark Read";
+        if(status.textContent === "Read"){
+            readToggleBtn.textContent = "Mark Unread";
+        } else {
+            readToggleBtn.textContent = "Mark Read";
+        };
+        
         readToggleBtn.classList.add("read-toggle-btn");
         btnContainer.appendChild(readToggleBtn);
 
@@ -82,4 +102,22 @@ function displayBook(){
 };
 
 displayBook();
+
+addBookBtn.addEventListener("click", (event)=>{
+    dialogBox.showModal();
+});
+
+dialogBox.addEventListener("close", ()=>{
+    form.reset();
+});
+
+dialogCloseBtn.addEventListener("click", ()=>{
+    dialogBox.close();
+})
+
+submitBtn.addEventListener("click", (event)=>{
+    event.preventDefault();
+    addBookToLibrary();
+    dialogBox.close();
+})
 
