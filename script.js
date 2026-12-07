@@ -78,6 +78,13 @@ function displayBook(){
         
         status.textContent = `${book.status}`;
         status.classList.add("status-badge");
+        
+        if(book.status==="Read"){
+           status.classList.add("read"); 
+        } else {
+            status.classList.add("unread");
+        }
+
         container.appendChild(status);
 
         btnContainer.classList.add("btn-container");
