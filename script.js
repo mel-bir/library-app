@@ -23,6 +23,8 @@ const myLibrary = [
     },
 ];
 
+const copyOfMyLibrary = [...myLibrary];
+
 function Book(title, author, pages, status){
     this.title = title;
     this.author = author;
@@ -43,13 +45,15 @@ function addBookToLibrary(){
     }
 
     const book = new Book(title, author, pages, status);
-    myLibrary.length = 0;
     myLibrary.push(book);
+    copyOfMyLibrary.length = 0;
+    copyOfMyLibrary.push(book);
     displayBook();
 }
 
 function displayBook(){
-    for (let book of myLibrary){
+    for (let book of copyOfMyLibrary){
+        book.id = crypto.randomUUID();
         let container = document.createElement("div");
         let title = document.createElement("h3");
         let author = document.createElement("p");
@@ -100,7 +104,7 @@ function displayBook(){
 
         removeBtn.textContent = "Remove";
         removeBtn.classList.add("remove-btn");
-        btnContainer.appendChild(removeBtn);    
+        btnContainer.appendChild(removeBtn);   
 
         container.appendChild(btnContainer);
 
