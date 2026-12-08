@@ -104,6 +104,7 @@ function displayBook(){
 
         removeBtn.textContent = "Remove";
         removeBtn.classList.add("remove-btn");
+        removeBtn.id = book.id;
         btnContainer.appendChild(removeBtn);   
 
         container.appendChild(btnContainer);
@@ -132,3 +133,10 @@ submitBtn.addEventListener("click", (event)=>{
     dialogBox.close();
 })
 
+mainContent.addEventListener("click", removeCard);
+
+function removeCard(event){
+    const btn = event.target.closest(".remove-btn");
+    const card = btn.closest(".card");
+    mainContent.removeChild(card);
+}
