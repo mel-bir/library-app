@@ -137,6 +137,28 @@ mainContent.addEventListener("click", removeCard);
 
 function removeCard(event){
     const btn = event.target.closest(".remove-btn");
+    if(!btn) return;
     const card = btn.closest(".card");
     mainContent.removeChild(card);
-}
+};
+
+mainContent.addEventListener("click", statusToggle);
+
+function statusToggle(event){
+    const statusBtn = event.target.closest(".read-toggle-btn");
+    if(!statusBtn) return;
+    const card = statusBtn.closest(".card");
+    const status = card.querySelector(".status-badge");
+
+    if(status.textContent === "Read"){
+        status.textContent = "Not read yet";
+        statusBtn.textContent = "Mark Read";
+        status.classList.toggle("read");
+        status.classList.add("unread");
+    } else {
+        status.textContent = "Read";
+        statusBtn.textContent = "Mark Unread"
+        status.classList.toggle("unread");
+        status.classList.add("read");
+    };
+};
