@@ -35,27 +35,27 @@
             <form id="form" method="dialog">
 
                 <div class="title">
-                    <label id="title">Title</label>
+                    <label for="title">Title</label>
                     <input name="title" id="title" type="text" placeholder="e.g., The Hobbit" required>
                 </div>
 
                 <div class="author">
-                    <label id="author">Author</label>
+                    <label for="author">Author</label>
                     <input name="author" id="author"" type="text" placeholder="e.g., J.R.R Tolkien" required>                    
                 </div>
 
                 <div class="pages">
-                    <label id="pages">Pages</label>
-                    <input name="pages" id="pages" type="number" placeholder="e.g., 310" required>                    
+                    <label for="pages">Pages</label>
+                    <input name="pages" id="pages" type="number" min="1" placeholder="e.g., 310" required>                    
                 </div>
 
                 <div class="check">
-                    <input id="check" type="checkbox">
-                    <label name="check" id="check">I have read this book</label>                    
+                    <input id="is-read" type="checkbox" name="isRead">
+                    <label for="is-read">I have read this book</label>                    
                 </div>
 
                 <div class="form-button-container">
-                    <button id="cancel" value="cancel">Cancel</button>
+                    <button type="button" id="cancel-btn">Cancel</button>
                     <button type="submit" id="submit-btn">Add Book</button>                    
                 </div>
                 
