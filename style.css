@@ -116,22 +116,27 @@ body {
     gap: 20px;
 }
 
-.card {
+.empty-msg {
+    margin: 0 auto;
+    border: 3px dotted var(--border-light);
+}
+
+.book-card {
     border: 1px solid var(--border-light);
     border-radius: 10px;
     padding: 20px 20px;
     background-color: var(--bg-card);
 }
 
-.card:hover {
+.book-card:hover {
     box-shadow: 2px 4px 1px 0 var(--shadow-card);
 }
 
-.book-heading {
+.book-title {
     margin-bottom: 10px;
 }
 
-.book-metadata {
+.book-meta {
     color: var(--text-muted);
     font-size: var(--text-base);
     margin-bottom: 10px;
@@ -157,7 +162,7 @@ body {
     color: var(--status-unread-text);
 }
 
-.btn-container {
+.action-cards {
     display: flex;
     justify-content: space-between;
     border-top: 1px solid var(--border-light);
@@ -165,7 +170,7 @@ body {
     padding-top: 15px;
 }
 
-.read-toggle-btn {
+.toggle-read-btn {
     padding: 10px 60px;
     border-radius: 8px;
     border: 1px solid var(--border-light);
@@ -183,7 +188,7 @@ body {
     font-weight: var(--font-semibold);
 }
 
-.read-toggle-btn:hover {
+.toggle-read-btn:hover {
     cursor: pointer;
 }
 
@@ -305,7 +310,7 @@ input:focus {
     cursor: pointer;
 }
 
-#cancel {
+#cancel-btn {
     margin-right: 5px;
     border: 1px solid var(--border-input);
     background-color: var(--bg-card);
